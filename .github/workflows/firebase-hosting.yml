@@ -1,0 +1,15 @@
+# Deploys to Firebase Hosting through the shared workflow; see Nate314/deployment-templates.
+name: Deploy to Firebase Hosting
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  deploy:
+    uses: Nate314/deployment-templates/.github/workflows/firebase-hosting.yml@master

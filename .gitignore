@@ -1,3 +1,6 @@
 calendar/driftwood-calendar-url.md
 calendar/driftwood-calendar-config.json
 .env
+
+# Firebase CLI deploy cache
+.firebase/
